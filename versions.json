@@ -1,0 +1,61 @@
+{
+ "versions": [
+  {
+   "version": "2.24.1",
+   "minecraft": "26.3",
+   "everyone": true,
+   "file": "files/eazycraft-2.24.1-26.3.jar",
+   "size": 63890704,
+   "sha256": "a741617527bfbf3cc36721e190cdb97540f2e4df7469d58de2a856eb3aae66c1",
+   "news": [
+    {
+     "text": "eazycraft is a small icon in the Esc menu now, next to the other icons. The wide button is gone."
+    }
+   ]
+  },
+  {
+   "version": "2.24.0",
+   "minecraft": "26.3",
+   "everyone": true,
+   "news": [
+    {
+     "text": "New name: this mod is called eazycraft now. Your settings and everything you saved stay."
+    },
+    {
+     "text": "Click a thing on the page where you move things: make it bigger or smaller, reset it or remove it. Only that one changes."
+    },
+    {
+     "text": "A small arrow next to every slider you changed puts only that one back to normal."
+    },
+    {
+     "text": "Spawner rates in one message: copy the one you were sent, then press Rates > Paste rates."
+    },
+    {
+     "text": "Your character's snowball smashes like real snow now, on your screen and in its face."
+    }
+   ]
+  },
+  {
+   "version": "2.23.0",
+   "minecraft": "26.3",
+   "everyone": false,
+   "news": [
+    {
+     "text": "Nine new ways to place a block: printer, pieces, portal, meteor, paper box, present, blueprint, lightning and parachute."
+    },
+    {
+     "text": "A much simpler page: click on a picture, then three sliders for speed, size and sound. Each way remembers its own."
+    },
+    {
+     "text": "From hand and Bounce are as before. Drop, grow, spin, slide, stamp and jelly are gone."
+    },
+    {
+     "text": "Each new way has its own real sounds: thunder, paper, a printer, a party popper and more. Game > World > Placing blocks."
+    },
+    {
+     "text": "Fixed: the game stopped when you opened the Character page from the main menu, before you were in a world."
+    }
+   ]
+  }
+ ]
+}
