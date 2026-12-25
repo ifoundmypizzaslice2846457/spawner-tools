@@ -1,6 +1,19 @@
 {
  "versions": [
   {
+   "version": "2.24.2",
+   "minecraft": "26.3",
+   "everyone": false,
+   "file": "files/eazycraft-2.24.2-26.3.jar",
+   "size": 63935354,
+   "sha256": "0b5669902a458d70819cb7f28e5371318cde2129000efbc09e28c00422ecf8d5",
+   "news": [
+    {
+     "text": "Small fixes."
+    }
+   ]
+  },
+  {
    "version": "2.24.1",
    "minecraft": "26.3",
    "everyone": true,
@@ -32,28 +45,6 @@
     },
     {
      "text": "Your character's snowball smashes like real snow now, on your screen and in its face."
-    }
-   ]
-  },
-  {
-   "version": "2.23.0",
-   "minecraft": "26.3",
-   "everyone": false,
-   "news": [
-    {
-     "text": "Nine new ways to place a block: printer, pieces, portal, meteor, paper box, present, blueprint, lightning and parachute."
-    },
-    {
-     "text": "A much simpler page: click on a picture, then three sliders for speed, size and sound. Each way remembers its own."
-    },
-    {
-     "text": "From hand and Bounce are as before. Drop, grow, spin, slide, stamp and jelly are gone."
-    },
-    {
-     "text": "Each new way has its own real sounds: thunder, paper, a printer, a party popper and more. Game > World > Placing blocks."
-    },
-    {
-     "text": "Fixed: the game stopped when you opened the Character page from the main menu, before you were in a world."
     }
    ]
   }
