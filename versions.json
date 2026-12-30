@@ -1,6 +1,28 @@
 {
  "versions": [
   {
+   "version": "2.25.0",
+   "minecraft": "26.3",
+   "everyone": true,
+   "file": "files/eazycraft-2.25.0-26.3.jar",
+   "size": 64206757,
+   "sha256": "711a09d9928f384542724b04de5fcae4f61a8fc9dedb7f19765966f6f08ae261",
+   "news": [
+    {
+     "text": "More FPS around mobs, chests, signs and floating texts. Everything looks exactly the same."
+    },
+    {
+     "text": "No more small freezes when you have many spawners."
+    },
+    {
+     "text": "Land next to you that sometimes stayed invisible shows up now. That was a bug in Minecraft."
+    },
+    {
+     "text": "An error in one part of the mod no longer closes your game."
+    }
+   ]
+  },
+  {
    "version": "2.24.2",
    "minecraft": "26.3",
    "everyone": false,
@@ -23,28 +45,6 @@
    "news": [
     {
      "text": "eazycraft is a small icon in the Esc menu now, next to the other icons. The wide button is gone."
-    }
-   ]
-  },
-  {
-   "version": "2.24.0",
-   "minecraft": "26.3",
-   "everyone": true,
-   "news": [
-    {
-     "text": "New name: this mod is called eazycraft now. Your settings and everything you saved stay."
-    },
-    {
-     "text": "Click a thing on the page where you move things: make it bigger or smaller, reset it or remove it. Only that one changes."
-    },
-    {
-     "text": "A small arrow next to every slider you changed puts only that one back to normal."
-    },
-    {
-     "text": "Spawner rates in one message: copy the one you were sent, then press Rates > Paste rates."
-    },
-    {
-     "text": "Your character's snowball smashes like real snow now, on your screen and in its face."
     }
    ]
   }
