@@ -1,6 +1,40 @@
 {
  "versions": [
   {
+   "version": "2.26.0",
+   "minecraft": "26.3",
+   "everyone": true,
+   "file": "files/eazycraft-2.26.0-26.3.jar",
+   "size": 67085371,
+   "sha256": "050896af31b5d594e45d308d925130edd9a959a6216da968a716dae1dffaa5e7",
+   "news": [
+    {
+     "text": "Six new themes: Midnight, Autumn, Halloween, Galaxy, Tropical and Glow mushrooms. Game > GUI > Themes."
+    },
+    {
+     "text": "Smooth letters in place of Minecraft's, if you like: only where your theme is, or everywhere in the game. Game > GUI > Themes > Letters."
+    },
+    {
+     "text": "The loading screen of a teleport: as it was, gone at once, or your own one. Settings > Clear view > Teleport loading screen."
+    },
+    {
+     "text": "Your inventory on your screen while you play. Off at first: Game > Screen > TPS and info."
+    },
+    {
+     "text": "The player list has the look of your theme, is smaller and sharper, and you can move it."
+    },
+    {
+     "text": "Point at a map in any menu and hold Shift to see its picture."
+    },
+    {
+     "text": "Small icons in front of every tab of the side menu. Settings > This menu changes or hides them."
+    },
+    {
+     "text": "The Overview has two looks now: Simple and New. One button on the page changes it."
+    }
+   ]
+  },
+  {
    "version": "2.25.0",
    "minecraft": "26.3",
    "everyone": true,
@@ -19,19 +53,6 @@
     },
     {
      "text": "An error in one part of the mod no longer closes your game."
-    }
-   ]
-  },
-  {
-   "version": "2.24.2",
-   "minecraft": "26.3",
-   "everyone": false,
-   "file": "files/eazycraft-2.24.2-26.3.jar",
-   "size": 63935354,
-   "sha256": "0b5669902a458d70819cb7f28e5371318cde2129000efbc09e28c00422ecf8d5",
-   "news": [
-    {
-     "text": "Small fixes."
     }
    ]
   },
